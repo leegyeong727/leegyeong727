@@ -1,6 +1,6 @@
 <p><img src="./assets/header.svg" alt="Leegyeong's GitHub Repository. From boards to the cloud" width="100%"></p>
 
-> ### Hi, I'm Leegyeong Kim, an aspiring cloud engineer.
+> ### Enjoy the journey, not just the destination
 
 ### Contact
 
@@ -15,8 +15,8 @@
 ![Linux](https://img.shields.io/badge/Linux-333333?style=flat-square&logo=linux&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-1D63ED?style=flat-square&logo=docker&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-00796B?style=flat-square&logo=fastapi&logoColor=white)
-![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-007A80?style=flat-square&logo=arduino&logoColor=white)
+![Fusion 360](https://img.shields.io/badge/Fusion%20360-B4622A?style=flat-square&logo=autodesk&logoColor=white)
 
 **Learning**
 
