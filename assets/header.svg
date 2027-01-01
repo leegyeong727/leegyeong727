@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 190" role="img" aria-label="Leegyeong's GitHub Repository">
+<defs><linearGradient id="g"><stop offset="0" stop-color="#0F766E"/><stop offset="1" stop-color="#1D4ED8"/></linearGradient></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Noto Sans CJK KR",sans-serif;fill:#fff}</style>
+<rect width="1000" height="190" rx="10" fill="url(#g)"/>
+<text x="500" y="98" font-size="56" font-weight="800" text-anchor="middle">Leegyeong's GitHub Repository</text>
+<text x="500" y="146" font-size="28" font-weight="500" text-anchor="middle">From boards to the cloud ☁️</text>
+</svg>
