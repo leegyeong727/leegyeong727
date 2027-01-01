@@ -1,4 +1,4 @@
-<p><img src="./assets/header.svg" alt="Leegyeong's GitHub Repository. From boards to the cloud" width="100%"></p>
+<p><img src="./assets/header.svg?v=2" alt="Leegyeong's GitHub Repository. From boards to the cloud" width="100%"></p>
 
 > ### Enjoy the journey, not just the destination
 
