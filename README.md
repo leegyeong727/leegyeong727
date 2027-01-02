@@ -4,7 +4,7 @@
 
 ### Contact
 
-[![Gmail](https://img.shields.io/badge/llkk0727@gmail.com-D93025?style=flat-square&logo=gmail&logoColor=white)](mailto:llkk0727@gmail.com)
+[![Gmail](https://img.shields.io/badge/llkk0727@gmail.com-D93025?style=flat-square&logo=gmail&logoColor=white)](mailto:kimleegyeong@inu.ac.kr)
 
 ---
 
